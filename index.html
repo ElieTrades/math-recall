@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Recall</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header>
+
+            <h1>Math Recall</h1>
+
+            <p class="subtitle">
+                Arithmetic fluency training for adults
+            </p>
+
+        </header>
+
+
+        <section class="mode-selector">
+
+            <button class="mode-btn active" data-mode="mixed">
+                Mixed
+            </button>
+
+            <button class="mode-btn" data-mode="multiplication">
+                Multiplication
+            </button>
+
+            <button class="mode-btn" data-mode="division">
+                Division
+            </button>
+
+            <button class="mode-btn" data-mode="fractionDecimal">
+                Fraction ↔ Decimal
+            </button>
+
+            <button class="mode-btn" data-mode="fractionPercent">
+                Fraction ↔ Percentage
+            </button>
+
+            <button class="mode-btn" data-mode="decimalPercent">
+                Decimal ↔ Percentage
+            </button>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>Current Streak</span>
+                <h2 id="currentStreak">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Best Streak</span>
+                <h2 id="bestStreak">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Accuracy</span>
+                <h2 id="accuracy">0%</h2>
+            </div>
+
+        </section>
+
+
+        <main class="quiz-container">
+
+            <h2 id="question">
+                Press Enter to begin
+            </h2>
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Type answer..."
+                autocomplete="off"
+            >
+
+            <button id="submitBtn">
+                Submit
+            </button>
+
+            <div id="feedback"></div>
+
+            <div id="hint"></div>
+
+        </main>
+
+
+        <section class="progress">
+
+            <div class="progress-item">
+                Correct:
+                <span id="correctCount">0</span>
+            </div>
+
+            <div class="progress-item">
+                Total:
+                <span id="totalCount">0</span>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
